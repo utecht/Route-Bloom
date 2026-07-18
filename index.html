@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Route Bloom</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #000;
+        overflow: hidden;
+        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+      }
+      /* Stage keeps the export aspect ratio so preview framing is WYSIWYG. */
+      #stage {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #map-container {
+        position: relative;
+        background: #000;
+        transform-origin: top left;
+      }
+      #loading {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #8fa3b0;
+        font-size: 14px;
+        letter-spacing: 0.05em;
+        pointer-events: none;
+        z-index: 5;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage">
+      <div id="map-container"></div>
+    </div>
+    <div id="loading">loading rides…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

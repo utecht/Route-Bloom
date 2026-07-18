@@ -1,1 +1,7 @@
-data/
+# Ride data (FIT/GPX tracks) — never commit; contains location history.
+# Anchored so src/data/ (source code) is NOT ignored.
+/data/
+
+node_modules/
+dist/
+.DS_Store
